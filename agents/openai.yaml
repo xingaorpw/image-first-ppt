@@ -1,0 +1,4 @@
+interface:
+  display_name: "先图后字 · PPT 设计"
+  short_description: "先按构图生成无字背景，再叠加可编辑标题、图片和标注，逐页检查放映效果"
+  default_prompt: "使用 $image-first-ppt，先为每页设计无字底图，再叠加可编辑的文字和实图，生成并检查演示文稿。"
